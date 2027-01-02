@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="320" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE8F2"/>
+      <stop offset="52%" stop-color="#FFF7FB"/>
+      <stop offset="100%" stop-color="#DCF2FF"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#FBCFE8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="prismGrad" x1="80" y1="68" x2="240" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="50%" stop-color="#F9A8D4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="ribbonGrad" x1="56" y1="210" x2="266" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#F472B6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FBCFE8" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="heartCore" x1="125" y1="120" x2="195" y2="198" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#FDE2F0"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft healing sky backdrop -->
+  <rect width="320" height="320" rx="64" fill="url(#skyBg)"/>
+  <circle cx="160" cy="152" r="144" fill="url(#halo)"/>
+
+  <!-- Soft bokeh orbs -->
+  <circle cx="62" cy="72" r="24" fill="#FFFFFF" fill-opacity="0.55"/>
+  <circle cx="258" cy="244" r="30" fill="#BAE6FD" fill-opacity="0.38"/>
+  <circle cx="250" cy="76" r="14" fill="#F9A8D4" fill-opacity="0.45"/>
+
+  <!-- Celestial astrolabe rings -->
+  <circle cx="160" cy="160" r="112" stroke="#EC6D9B" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <circle cx="160" cy="160" r="88" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.5"/>
+  <ellipse cx="160" cy="160" rx="118" ry="44" transform="rotate(-24 160 160)" stroke="url(#ribbonGrad)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Translucent starlight crystal diamond -->
+  <path d="M160 66L228 160L160 254L92 160L160 66Z" fill="#FFFFFF" fill-opacity="0.52" stroke="url(#prismGrad)" stroke-width="2.5"/>
+  <path d="M160 88L208 160L160 232L112 160L160 88Z" fill="url(#heartCore)" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- Aemeath-inspired luminous pulse wave + subtle heart core -->
+  <path d="M160 186C160 186 130 167.5 130 147.5C130 137.8 137.6 131 146.5 131C152.3 131 157.4 134.2 160 138.9C162.6 134.2 167.7 131 173.5 131C182.4 131 190 137.8 190 147.5C190 167.5 160 186 160 186Z" fill="url(#prismGrad)" fill-opacity="0.88"/>
+  <path d="M116 160H142L150 145L158 173L167 152L174 160H204" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 4-point starlight sparkles & floating petals -->
+  <path d="M236 96L240 107L251 111L240 115L236 126L232 115L221 111L232 107L236 96Z" fill="#FFFFFF"/>
+  <path d="M84 204L86.8 212L94.8 214.8L86.8 217.6L84 225.6L81.2 217.6L73.2 214.8L81.2 212L84 204Z" fill="#F472B6" fill-opacity="0.85"/>
+  <circle cx="104" cy="96" r="4" fill="#38BDF8" fill-opacity="0.75"/>
+  <circle cx="226" cy="216" r="3.5" fill="#EC6D9B" fill-opacity="0.75"/>
+</svg>
